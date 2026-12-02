@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	 <bean id="project1" class="com.exam3.Project">
+	 <constructor-arg name="pid" value="102"/>
+	 <constructor-arg name="pname" value="e commerce"/>
+	 <constructor-arg name="teq" value="java"/>
+	 
+	 </bean>
+	 <bean id="project2" class="com.exam3.Project">
+	 <constructor-arg name="pid" value="105"/>
+	 <constructor-arg name="pname" value="web app"/>
+	 <constructor-arg name="teq" value="python"/>
+	 
+	 </bean>
+	 
+	 <bean id="manager" class="com.exam3.Manager">
+	 
+	 <constructor-arg name="mid" value="193"/>
+	 <constructor-arg name="mname" value="sam"/>
+	 </bean>
+	 
+	 <bean id="emp" class="com.exam3.Employee">
+	 
+	 <constructor-arg name="eid" value="2038"/>
+	 <constructor-arg name="ename" value="ak"/>
+	 <constructor-arg name="desg" value="hyd"/>	
+	 <constructor-arg name="manager" ref="manager"/>
+	 <constructor-arg name="projects" >
+	 
+	 <list>
+	 	<ref bean="project1"/>
+	 	<ref bean="project2"/>
+	 </list>
+	 </constructor-arg>
+	 
+	 </bean>
+	 
+	 <bean id="cab" class="com.exam3.Cap" scope="prototype"></bean>
+</beans>

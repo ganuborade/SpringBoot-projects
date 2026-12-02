@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- <bean id="book" class="com.taskday9Qs4.Book">
+    
+    <property name="id" value="101" />
+    <property name="bname" value="java" />
+    <property name="author" value="ram" />
+    <property name="price" value="504" />
+  
+    </bean> -->
+    
+    <bean id="book" class="com.taskday9Qs4.Book">
+    
+	    <constructor-arg value="102"/>
+	    <constructor-arg value="java"/>
+	    <constructor-arg value="ram"/>
+	    <constructor-arg value="504"/>
+    
+    </bean> 
+
+</beans>

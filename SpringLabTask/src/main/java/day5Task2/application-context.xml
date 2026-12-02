@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+  
+           <bean id="payment" class="day5Task2.Payment">
+           
+           	
+           	<property name="payId" value="102"/>
+           	<property name="payMode" value="UPI"/>
+           	
+           </bean>
+           
+          <bean id="order" class="day5Task2.Order" autowire="byType">
+           
+           <property name="orderId" value="103"></property>
+           <property name="productName" value="i-phone"></property>
+           
+            </bean>
+           <!--  <bean id="order" class="day5Task2.Order" autowire="byName">
+           
+           <property name="orderId" value="103"></property>
+           <property name="productName" value="i-phone"></property>
+           </bean>  -->
+           
+           
+          
+          
+</beans>
+

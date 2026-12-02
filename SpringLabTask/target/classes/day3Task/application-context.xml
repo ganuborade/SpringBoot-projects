@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+  
+           
+          <bean id="bank" class="day3Task.BankCustomer">
+           
+           	<constructor-arg  value="101"/>
+           	<constructor-arg  value="sam"/>
+           	<property name="accountType" value="C"/>
+           	<property name="branchName" value="hyd"/>
+           	
+           </bean> 
+          
+           
+           <bean id="doctor" class="day3Task.Doctor">
+           
+           	<constructor-arg  value="101"/>
+           	<constructor-arg  value="sam"/>
+           	<property name="spe" value="genral-surgen"/>
+           	<property name="hospitalName" value="Appolo"/>
+           	
+           </bean>
+          
+</beans>
+

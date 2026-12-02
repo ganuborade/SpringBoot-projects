@@ -1,0 +1,18 @@
+student:
+ id: 103
+ name: sam testing
+ branch: cse
+ admission: false
+ subjects:
+   - java
+   - python
+   - c
+ marks:
+   - 78
+   - 80
+   - 93
+univercity:
+ id: 1003
+ name: DBatu
+ address: raigad
+ 

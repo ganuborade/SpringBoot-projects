@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;hibernate-cnf.xml&apos; to &apos;HibernateTasks/src/main/java/hibernateTask3&apos;&#x0D;&#x0A;- Original project: &apos;HibernateTasks&apos;&#x0D;&#x0A;- Destination element: &apos;HibernateTasks/src/main/java/hibernateTask3&apos;&#x0D;&#x0A;- Original element: &apos;hibernate-cnf.xml&apos;" description="Copy file" destination="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;hibernateTask3" element1="src/main/java/Spring/HibernateTasks/hibernate-cnf.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1791431630083" units="0" version="1.0"/>
+</session>

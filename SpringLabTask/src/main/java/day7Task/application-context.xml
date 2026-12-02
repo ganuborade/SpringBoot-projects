@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+  
+         <bean id="smartHome" class="day7Task.SmartHome">
+         
+         <property name="devices">
+         
+	         <list>
+	         	<value>Smart TV</value>
+	         	<value>Thermostat</value>
+	         	<value>Security Camera</value>
+	         </list>
+         </property>
+         
+         
+         <property name="supportedModels">
+         
+         	<list>
+         		<value>ECO</value>
+         		<value>Night</value>
+         		<value>Away</value>
+         	</list>
+         </property>
+         
+         
+         <property name="rooms">
+         
+         <set>
+         	<value>BedRoom</value>
+         	<value>Kitchen</value>
+         	<value>Living Room</value>
+         </set>
+         </property>
+         
+         <property name="deviceLocations">
+         
+         	<map>
+         		<entry key="Smart TV" value="Living Room"/>
+         		<entry key="Thermostat" value="Hallway"/>
+         		<entry key="Security Camera" value="Front Porch"/>
+         	</map>
+         </property>
+         
+         
+         </bean>
+          
+          
+</beans>
+

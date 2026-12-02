@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	  <bean id="course" class="com.exam2.Course">
+	<constructor-arg name="courseId" value="101"/>
+	<constructor-arg name="courseName" value="java"/>
+	<constructor-arg name="trainerName" value="mahendra"/>
+	<constructor-arg name="topics">
+		<set>
+			<value>oops</value>
+			<value>collection</value>
+			<value>exception</value>
+		</set>	
+	</constructor-arg>
+	</bean>
+    
+   
+   
+   <bean id="order" class="com.exam2.Order" scope="prototype">
+   
+   </bean>
+	  
+
+</beans>

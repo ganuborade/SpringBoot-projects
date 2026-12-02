@@ -1,0 +1,13 @@
+package com.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+
+@Controller
+public class LogicController {
+
+	public String dynamicData(Model model)
+	{
+		model.addAllAttribute("name","siraj");
+	}
+}

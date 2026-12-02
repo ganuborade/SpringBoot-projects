@@ -1,0 +1,6 @@
+payment:
+ paymentId: 101
+ paymentEnvirnment: development
+ paymentMethod: UPI
+ status: done
+ url: https://localhost:8080/payment

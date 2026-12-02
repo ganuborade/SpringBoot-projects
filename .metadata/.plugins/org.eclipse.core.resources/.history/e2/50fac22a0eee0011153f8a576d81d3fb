@@ -1,0 +1,20 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+<%@ page import="java.util.List"%>
+<%@ page isELIgnored="false"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Object elements</title>
+</head>
+<body>
+	<h1>Email is: ${emp.email }</h1>
+	<h1>UserName: ${emp.username }</h1>
+	<h1>Password: ${emp.password }</h1>
+
+	<c:for var=data items="${emp}">
+		<h1>${data }</h1>
+		</c:for>
+</body>
+</html>

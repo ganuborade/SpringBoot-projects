@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<bean id="employee1" class="day10Task1.Employee">
+		<property name="eid" value="101"/>
+		<property name="ename" value="sam"/>
+		<property name="dept" value="hr"/>
+		<property name="salary" value="98900"></property>
+	</bean>
+	
+	<bean id="employee2" class="day10Task1.Employee">
+		<property name="eid" value="102"/>
+		<property name="ename" value="ganu"/>
+		<property name="dept" value="developer"/>
+		<property name="salary" value="58900"></property>
+	</bean>
+	
+	<bean id="employee3" class="day10Task1.Employee">
+		<property name="eid" value="103"/>
+		<property name="ename" value="akash"/>
+		<property name="dept" value="data"/>
+		<property name="salary" value="48900"></property>
+	</bean>
+
+	<bean id="company" class="day10Task1.Company">
+	   <property name="employees">
+		   <map>
+		   
+			   <entry key="latur" value-ref="employee1"/>
+			   <entry key="pune" value-ref="employee2"/>
+			   <entry key="beed" value-ref="employee3"/>
+		   </map>
+	   </property>
+  
+   </bean>
+
+
+  <!--   <bean id="company" class="day10Task1.Company">
+	   <property name="employees">
+		   <set>
+		   
+			   	<ref bean="employee1"/>
+			   	<ref bean="employee2"/>
+			   	<ref bean="employee3"/>
+		   </set>
+	   </property>
+  
+   </bean>
+    
+    -->
+	  
+
+</beans>

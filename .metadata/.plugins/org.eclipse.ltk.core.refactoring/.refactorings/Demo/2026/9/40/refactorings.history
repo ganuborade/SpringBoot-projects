@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move package &apos;springCoreProject&apos; to &apos;SpringLabTask/src/main/java/day1Task&apos;&#x0D;&#x0A;- Original project: &apos;Demo&apos;&#x0D;&#x0A;- Destination element: &apos;SpringLabTask/src/main/java/day1Task&apos;&#x0D;&#x0A;- Original element: &apos;Demo/src/main/java/springCoreProject&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move package" destination="=SpringLabTask/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;day1Task" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;springCoreProject" flags="589830" fragments="1" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.movePackages" stamp="1790568808143" version="1.0"/>
+</session>

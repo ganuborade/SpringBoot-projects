@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="dept1" class="day4Task.Department" autowire-candidate="default">
+        <property name="deptId" value="123"/>
+        <property name="deptName" value="cse"/>
+    </bean>
+    
+    <bean id="dept" class="day4Task.Department" autowire-candidate="false">
+        <property name="deptId" value="345"/>
+        <property name="deptName" value="ee"/>
+    </bean>
+
+    <bean id="emp" class="day4Task.Employee" autowire="byType">
+        <property name="empId" value="123"/>
+        <property name="eName" value="cse"/>
+    </bean>
+
+</beans>

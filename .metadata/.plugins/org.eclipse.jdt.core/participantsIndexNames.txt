@@ -1,0 +1,9 @@
+INDEX VERSION 1.134
+D:\Eclipse_Projects\SpringBatch58\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1007864155.index
+\DemoMVC01\src\main\resources
+D:\Eclipse_Projects\SpringBatch58\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3988101942.index
+\SpringCoreMVCFirst\src\main\java
+D:\Eclipse_Projects\SpringBatch58\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2467267751.index
+\nit\src\main\java
+D:\Eclipse_Projects\SpringBatch58\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1436269681.index
+\SpringCoreMVCproject2\src\main\java

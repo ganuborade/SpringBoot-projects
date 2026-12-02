@@ -1,0 +1,18 @@
+student:
+ id: 102
+ name: sam production
+ branch: cse
+ admission: true
+ subjects:
+   - java
+   - python
+   - c
+ marks:
+   - 78
+   - 23
+   - 34
+univercity:
+ id: 1002
+ name: DBatu
+ address: raigad
+ 

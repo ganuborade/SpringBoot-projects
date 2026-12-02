@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	  
+<!--	<bean id="product" class="com.exam.Product">
+	<constructor-arg value="101"/>
+	<constructor-arg value="mobile"/>
+	<constructor-arg value="13500"/>
+	</bean> -->
+	
+	<!--  <bean id="emp" class="com.exam.Employee">
+	<property name="empId" value="102"/>
+	<property name="empName" value="sam"/>
+	<property name="dept" value="hr department"/>
+	</bean> -->
+	
+	
+	<!--  <bean id="engine" class="com.exam.Engine">
+	<property name="engNumber" value="123"/>
+	<property name="engType" value="auto"/>
+	</bean>
+	<bean id="car" class="com.exam.Car" autowire="byType">
+	<property name="carName" value="bmw"/>
+	</bean> -->
+	
+	<bean id="battary" class="com.exam.Battary">
+	<property name="batCap" value="old"/>
+	<property name="batType" value="6000mh"/>
+	</bean>
+	
+	<bean id="mobile" class="com.exam.Mobile" autowire="byName">
+	<property name="mobileName" value="i-phone"/>
+	</bean>
+	
+</beans>

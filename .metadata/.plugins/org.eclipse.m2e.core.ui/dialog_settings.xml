@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\Eclipse_Projects\SpringBatch58\JUNITTesting1\src\main\java\com\training\app\Exam.java"/>
+			<item value="F:\SpringBatch58\JUnitTesting\src\test\java\com\jUnit\CalculationTestJUnit.java"/>
+			<item value="F:\SpringBatch58\JUnitTesting"/>
+			<item value="F:\SpringBatch58\HibernateOneTomanymapping\src\main\java\com\nit\App.java"/>
+			<item value="F:\SpringBatch58\Hibernatemapping\src\main\java\com\entity\Answer.java"/>
+			<item value="F:\SpringBatch58\HibernateDay6\src\main\java\com\entity\Address.java"/>
+			<item value="F:\SpringBatch58\HibernateTasks\src\main\java\hibernateTask3\App.java"/>
+			<item value="F:\SpringBatch58\SpringLabTask\src\main\java\day20Task1\Employee.java"/>
+			<item value="F:\SpringBatch58\Batch58DemoPrograms\src\com\task1\ProofOfIsAHAsA.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="MVC.SpringmvcFirst"/>
+			<item value="com"/>
+		</list>
+		<list key="groupId">
+			<item value="MVC"/>
+			<item value="com"/>
+			<item value="DemoMVC01"/>
+			<item value="DevDolphins"/>
+		</list>
+		<list key="artifactId">
+			<item value="SpringmvcFirst"/>
+			<item value="SpringMvc"/>
+			<item value="DemoMVC01"/>
+			<item value="nit"/>
+			<item value="HibernateCRUDProjectorm"/>
+			<item value="SpringJDBCTaskActor"/>
+			<item value="SpringCore-Profiles"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\ganub\Downloads\SpringBootClassWork"/>
+			<item value="F:\SpringBatch58\SpringBootFirstProject"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

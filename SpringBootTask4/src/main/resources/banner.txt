@@ -1,0 +1,11 @@
+${AnsiColor.BRIGHT_GREEN}
+ __  __          _                   
+
+|  \/  |_   _   / \   _ __  _ __     
+| |\/| | | | | / _ \ | '_ \| '_ \    
+| |  | | |_| |/ ___ \| |_) | |_) |   
+|_|  |_|\__, /_/   \_\ .__/| .__/    
+        |___/        |_|   |_|       
+${AnsiColor.DEFAULT}
+:: Application Version: ${spring-boot.formatted-version}
+:: Java Version:        ${java.version}

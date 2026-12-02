@@ -1,0 +1,18 @@
+student:
+ id: 101
+ name: sam developer
+ branch: cse
+ admission: true
+ subjects:
+   - java
+   - python
+   - c
+ marks:
+   - 78
+   - 80
+   - 93
+univercity:
+ id: 1001
+ name: DBatu
+ address: raigad
+ 

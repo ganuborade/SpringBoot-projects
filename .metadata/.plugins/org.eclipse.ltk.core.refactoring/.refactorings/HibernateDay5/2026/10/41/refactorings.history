@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;Task.HibernateDay5&apos; to &apos;com.nit&apos;&#x0D;&#x0A;- Original project: &apos;HibernateDay5&apos;&#x0D;&#x0A;- Original element: &apos;HibernateDay5/src/main/java/Task.HibernateDay5&apos;&#x0D;&#x0A;- Renamed element: &apos;HibernateDay5/src/main/java/com.nit&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;Task.HibernateDay5&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;Task.HibernateDay5" name="com.nit" qualified="false" references="true" stamp="1791519652029" textual="false" version="1.0"/>
+</session>
