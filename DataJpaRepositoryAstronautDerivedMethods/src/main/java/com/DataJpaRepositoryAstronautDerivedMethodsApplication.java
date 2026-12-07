@@ -23,7 +23,8 @@ public class DataJpaRepositoryAstronautDerivedMethodsApplication {
 	public static void main(String[] args) {
 
 		Scanner sc = new Scanner(System.in);
-		ApplicationContext contex = SpringApplication.run(DataJpaRepositoryAstronautDerivedMethodsApplication.class, args);
+		ApplicationContext contex = SpringApplication.run(DataJpaRepositoryAstronautDerivedMethodsApplication.class,
+				args);
 
 		AstronautService bean = contex.getBean(AstronautService.class);
 		while (true) {
@@ -55,7 +56,14 @@ public class DataJpaRepositoryAstronautDerivedMethodsApplication {
 
 				Astronaut as = new Astronaut(name, age, nationality, spaceAgency, experienceYears, missionCount);
 				Astronaut data = bean.saveData(as);
-				System.out.println("Astronaut added into database with id: " + data.getAstronautid());
+				if (data != null) {
+
+					System.out.println("Astronaut added into database with id: " + data.getAstronautid());
+				}
+				else
+				{
+					System.out.println("Something went wrong try again..");
+				}
 			}
 			case 2 -> {
 
@@ -74,7 +82,7 @@ public class DataJpaRepositoryAstronautDerivedMethodsApplication {
 				if (a != null) {
 					System.out.println(a);
 				} else {
-					System.out.println("Data not found with this id: "+id+" try agin");
+					System.out.println("Data not found with this id: " + id + " try agin");
 				}
 
 			}
@@ -92,7 +100,7 @@ public class DataJpaRepositoryAstronautDerivedMethodsApplication {
 				if (!a.isEmpty()) {
 					a.forEach(System.out::println);
 				} else {
-					System.out.println("Data not found with this id: "+name+" try agin");
+					System.out.println("Data not found with this id: " + name + " try agin");
 				}
 
 			}
@@ -104,7 +112,7 @@ public class DataJpaRepositoryAstronautDerivedMethodsApplication {
 				if (!a.isEmpty()) {
 					a.forEach(System.out::println);
 				} else {
-					System.out.println("Data not found with this id: "+count+" try agin");
+					System.out.println("Data not found with this id: " + count + " try agin");
 				}
 
 			}

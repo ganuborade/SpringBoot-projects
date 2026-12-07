@@ -33,16 +33,16 @@ public class App
         doctor1.setDepartment(dept1);
         
         Doctor doctor2=new Doctor();
-        doctor1.setDoctorName("Dr. Neha Verma");
-        doctor1.setSpecialization(" Cardiologist");
-        doctor1.setSalary(85000.0);
-        doctor1.setDepartment(dept1);
+        doctor2.setDoctorName("Dr. Neha Verma");
+        doctor2.setSpecialization(" Cardiologist");
+        doctor2.setSalary(85000.0);
+        doctor2.setDepartment(dept1);
 
         Doctor  doctor3=new Doctor();
-        doctor1.setDoctorName("Dr. Rahul Kumar");
-        doctor1.setSpecialization(" Cardiologist");
-        doctor1.setSalary(80000.0);
-        doctor1.setDepartment(dept1);
+        doctor3.setDoctorName("Dr. Rahul Kumar");
+        doctor3.setSpecialization(" Cardiologist");
+        doctor3.setSalary(80000.0);
+        doctor3.setDepartment(dept1);
         
         
         List<Doctor> data=Arrays.asList(doctor2,doctor3,doctor1);
@@ -52,11 +52,11 @@ public class App
         Session session = factory.openSession();
         
         Transaction transaction = session.beginTransaction();
-        
         session.persist(dept1);
-        
+   
         session.persist(doctor1);
         session.persist(doctor2);
+        session.persist(doctor3);
        
         transaction.commit();
         session.close();

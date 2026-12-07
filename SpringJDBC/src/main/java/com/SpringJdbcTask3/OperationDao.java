@@ -15,6 +15,7 @@ public class OperationDao {
 	private static final String QUERY_FOR_UPDATE="update prod set price=? ,QTY=? where p_id=?";
 	
 	private static final String QUERY_FOR_DELETE="delete from prod where p_id=?";
+	
 	private JdbcTemplate template;
 
 	public OperationDao(JdbcTemplate template) {

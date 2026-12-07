@@ -30,7 +30,7 @@ public class Department {
 	@Column(name = "e_year", length = 4)
 	private Integer establiedYear;
 	
-	@OneToMany(mappedBy = "doctor")
+	@OneToMany(mappedBy = "department")
 	private List<Doctor> doctor;
 
 	

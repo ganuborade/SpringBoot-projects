@@ -1,7 +1,5 @@
 package com.entity;
 
-import java.util.List;
-
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -30,8 +28,8 @@ public class Doctor {
 	@Column(name = "salary", length = 8)
 	private Double salary;
 
-	@ManyToOne
 	@JoinColumn(name = "dept_id")
+	@ManyToOne
 	private Department department;
 
 }
