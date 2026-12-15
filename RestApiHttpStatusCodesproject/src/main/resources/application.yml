@@ -1,0 +1,18 @@
+server:
+ port: 8083
+
+spring:
+ application:
+  name: RestApiHttpStatusCodesproject
+ datasource:
+  url: jdbc:oracle:thin:@localhost:1521:FREE
+  username: GANU
+  driver-class-name: oracle.jdbc.OracleDriver
+  password: 123
+ jpa:
+  hibernate:
+   ddl-auto: update
+  show-sql: true
+ 
+
+

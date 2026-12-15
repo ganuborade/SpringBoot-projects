@@ -34,16 +34,19 @@
 	</section>
 	<section name="Maven2ProjectWizardArchifactPage">
 		<list key="package">
+			<item value="Exam.DemoProject"/>
 			<item value="MVC.SpringmvcFirst"/>
 			<item value="com"/>
 		</list>
 		<list key="groupId">
+			<item value="Exam"/>
 			<item value="MVC"/>
 			<item value="com"/>
 			<item value="DemoMVC01"/>
 			<item value="DevDolphins"/>
 		</list>
 		<list key="artifactId">
+			<item value="DemoProject"/>
 			<item value="SpringmvcFirst"/>
 			<item value="SpringMvc"/>
 			<item value="DemoMVC01"/>
