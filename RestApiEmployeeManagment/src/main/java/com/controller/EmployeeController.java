@@ -3,6 +3,7 @@ package com.controller;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -22,22 +23,26 @@ public class EmployeeController {
 	EmployeeService service;
 
 	@PostMapping("/save")
-	public String insert(@RequestBody Employee emp) {
+	public ResponseEntity<String> insert(@RequestBody Employee emp) {
 		return service.insert(emp);
 	}
 
+	@PostMapping("/saveAll")
+	public ResponseEntity<String> insert(@RequestBody List<Employee> emp) {
+		return service.insertAll(emp);
+	}
 	@GetMapping("/get")
-	public List<Employee> getAll() {
+	public ResponseEntity<List<Employee>> getAll() {
 		return service.getAll();
 	}
 
 	@GetMapping("/get/{id}")
-	public Employee get(@PathVariable("id") int id) {
+	public ResponseEntity<Employee> get(@PathVariable("id") int id) {
 		return service.getById(id);
 	}
 
 	@DeleteMapping("/delete/{id}")
-	public String deleteById(@PathVariable("id") int id) {
+	public ResponseEntity<String> deleteById(@PathVariable("id") int id) {
 		return service.deleteEmployee(id);
 	}
 }
