@@ -100,6 +100,7 @@
 	</section>
 	<section name="MavenProjectImportWizardPage">
 		<list key="rootDirectory">
+			<item value="D:\Eclipse_Projects\SpringBatch58\JunitMockTest"/>
 			<item value="C:\Users\ganub\Downloads\SpringBootClassWork"/>
 			<item value="F:\SpringBatch58\SpringBootFirstProject"/>
 		</list>

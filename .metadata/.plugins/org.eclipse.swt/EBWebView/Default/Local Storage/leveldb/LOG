@@ -1,3 +1,5 @@
-2026/12/18-07:29:17.153 106c Reusing MANIFEST D:\Eclipse_Projects\SpringBatch58\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/18-07:29:17.155 106c Recovering log #3
-2026/12/18-07:29:17.156 106c Reusing old log D:\Eclipse_Projects\SpringBatch58\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+2026/12/22-17:55:53.249 754 Recovering log #7
+2026/12/22-17:55:53.249 754 Level-0 table #9: started
+2026/12/22-17:55:53.295 754 Level-0 table #9: 0 bytes OK
+2026/12/22-17:55:53.305 754 Delete type=0 #7
+2026/12/22-17:55:53.305 754 Delete type=3 #5
